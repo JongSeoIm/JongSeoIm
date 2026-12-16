@@ -12,7 +12,7 @@
 
 - [react-stock](https://github.com/JongSeoIm/react-stock) — Finnhub 데이터를 조회해 미국 주식의 시세, 기업 정보, 뉴스와 차트를 보여주는 Next.js 대시보드
 - [workgrid](https://github.com/JongSeoIm/workgrid) — 일정, 프로젝트, 반복 일정과 월간 달력을 관리하는 SQLite 기반 로컬 우선 플래너
-- [fullstack-review](https://github.com/JongSeoIm/fullstack-review) — 풀스택 자바(Spring) 과정에서 배운 코드를 레슨·실행 따라가기·SQL 실습으로 다시 익히는 복습용 웹페이지
+- [fullstack-review](https://github.com/JongSeoIm/fullstack-review) — 풀스택 자바(Spring) 과정에서 배운 코드를 레슨·실행 따라가기·SQL 실습으로 다시 익히는 복습용 웹페이지 ([바로 보기](https://jongseoim.github.io/fullstack-review/))
 
 ## 사용한 기술
 
