@@ -1,18 +1,29 @@
-## 팀 프로젝트
+## 대표 프로젝트
 
-- [smart-mirror](https://github.com/JongSeoIm/smart-mirror) — Raspberry Pi와 MagicMirror²로 일정·뉴스·날씨·음성 제어를 거울 화면에 결합한 IoT 프로젝트
-- [nuguju](https://github.com/JongSeoIm/nuguju) — 시니어 사용자를 위한 주문 단계형 Android 키오스크
-- [cleartalk](https://github.com/JongSeoIm/cleartalk) — 기준 단어 듣기, 음성 인식, 반복 학습 기록을 연결한 Android 발음 연습 앱
-- [dermalens](https://github.com/JongSeoIm/dermalens) — 피부 여부를 먼저 확인하고 7개 병변 범주의 Top-3 후보를 보여주는 Web 분류 보조 서비스
-- [memora](https://github.com/JongSeoIm/memora) — MRI 해마 분할과 정량 특징을 이용해 CN·AD 모델 출력을 확인하는 연구용 시스템
-- [pamoon](https://github.com/JongSeoIm/pamoon) — Galaxy Watch ECG를 등록 신호와 비교하는 생체인식 연구용 인증 시스템
-- [k-fincheck](https://github.com/JongSeoIm/k-fincheck) — KIS 실시간 체결을 Kafka로 받아 화면에 반영하고, 공시 자료를 근거로 답하는 AI 대화 웹 서비스
+- **[MediCode](https://github.com/JongSeoIm/medicode)** — 병원 약품 코드 점검·승인 시스템
+- **[k-fincheck](https://github.com/JongSeoIm/k-fincheck)** — 실시간 주가·공시 기반 AI 주식 정보 서비스
+- **[pamoon](https://github.com/JongSeoIm/pamoon)** — 스마트워치 ECG 생체인증 시스템
+- **[memora](https://github.com/JongSeoIm/memora)** — MRI 해마 분석 기반 치매 분류 연구 시스템
+
+## 논문
+
+- **ECG 심박 기반 개인 식별을 위한 딥러닝 모델 비교 연구** — 임종서(제1저자) · 대한전자공학회 2026 하계종합학술대회 · 2026.06
+
+## 기타 프로젝트
+
+- **[nuguju](https://github.com/JongSeoIm/nuguju)** — 시니어 사용자를 위한 단계형 키오스크
+- **[dermalens](https://github.com/JongSeoIm/dermalens)** — 피부 병변 분류 보조 웹 서비스
+- **[cleartalk](https://github.com/JongSeoIm/cleartalk)** — 음성 인식 기반 발음 연습 앱
+- **[smart-mirror](https://github.com/JongSeoIm/smart-mirror)** — 음성 제어 스마트 미러
 
 ## 개인 프로젝트
 
-- [react-stock](https://github.com/JongSeoIm/react-stock) — Finnhub 데이터를 조회해 미국 주식의 시세, 기업 정보, 뉴스와 차트를 보여주는 Next.js 대시보드
-- [workgrid](https://github.com/JongSeoIm/workgrid) — 일정, 프로젝트, 반복 일정과 월간 달력을 관리하는 SQLite 기반 로컬 우선 플래너
-- [fullstack-review](https://github.com/JongSeoIm/fullstack-review) — 풀스택 자바(Spring) 과정에서 배운 코드를 레슨·실행 따라가기·SQL 실습으로 다시 익히는 복습용 웹페이지 ([바로 보기](https://jongseoim.github.io/fullstack-review/))
+- **[workgrid](https://github.com/JongSeoIm/workgrid)** — 로컬 우선 일정·프로젝트 플래너
+- **[react-stock](https://github.com/JongSeoIm/react-stock)** — 미국 주식 시세·뉴스 대시보드
+
+## 학습 기록
+
+- **[fullstack-review](https://github.com/JongSeoIm/fullstack-review)** — Java·Spring·SQL 복습용 코드 연습 웹페이지 ([바로 보기](https://jongseoim.github.io/fullstack-review/))
 
 ## 사용한 기술
 
@@ -40,8 +51,6 @@
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111" alt="React">
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript">
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
 <img src="https://img.shields.io/badge/Wear_OS-4285F4?style=flat-square&logo=wearos&logoColor=white" alt="Wear OS">
 
 **IoT**<br>
