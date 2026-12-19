@@ -11,47 +11,33 @@
   <tbody>
     <tr>
       <td>2026.11&nbsp;–&nbsp;2026.12</td>
-      <td><a href="https://github.com/JongSeoIm/medicode">medicode</a></td>
+      <td><a href="https://github.com/Lahmless/medicode">medicode</a></td>
       <td>병원 약품 목록을 심평원 표준코드와 연결해 오류를 찾고 승인하는 점검 시스템</td>
     </tr>
     <tr>
       <td>2026.10&nbsp;–&nbsp;2026.11</td>
-      <td><a href="https://github.com/JongSeoIm/k-fincheck">k-fincheck</a></td>
+      <td><a href="https://github.com/Lahmless/k-fincheck">k-fincheck</a></td>
       <td>Kafka로 받은 실시간 시세와 공시·실적 자료로 AI가 답하는 주식 정보 서비스</td>
     </tr>
     <tr>
       <td>2026.03&nbsp;–&nbsp;2026.06</td>
-      <td><a href="https://github.com/JongSeoIm/pamoon">pamoon</a></td>
+      <td><a href="https://github.com/Lahmless/pamoon">pamoon</a></td>
       <td>갤럭시 워치 ECG를 딥러닝 임베딩으로 바꿔 본인 여부를 판별하는 생체인증 시스템</td>
     </tr>
     <tr>
       <td>2025.08&nbsp;–&nbsp;2025.11</td>
-      <td><a href="https://github.com/JongSeoIm/memora">memora</a></td>
+      <td><a href="https://github.com/Lahmless/memora">memora</a></td>
       <td>MRI에서 해마를 분할하고 부피 특징으로 치매(CN/AD)를 분류하는 연구 시스템</td>
     </tr>
   </tbody>
 </table>
 
-## 논문 (제1저자)
+## 논문
 
-<table>
-  <thead>
-    <tr>
-      <th width="200">발표</th>
-      <th width="560">논문</th>
-      <th width="220">학회</th>
-      <th width="140">프로젝트</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>2026.06</td>
-      <td><strong>ECG 심박 기반 개인 식별을 위한 딥러닝 모델 비교 연구</strong><br><sub>Comparison of Deep Learning Models for ECG-based Biometric Identification Using Heartbeat Segments</sub></td>
-      <td>대한전자공학회<br>2026 하계종합학술대회</td>
-      <td><a href="https://github.com/JongSeoIm/pamoon">pamoon</a></td>
-    </tr>
-  </tbody>
-</table>
+- **Comparison of Deep Learning Models for ECG-based Biometric Identification Using Heartbeat Segments**
+
+  - 대한전자공학회 2026 하계종합학술대회, 2026.06
+  - 학술대회 논문 · 제1저자 · 포스터 발표 · 관련 프로젝트 - [pamoon](https://github.com/Lahmless/pamoon)
 
 ## 기타 프로젝트
 
@@ -66,22 +52,22 @@
   <tbody>
     <tr>
       <td>2025.03&nbsp;–&nbsp;2025.06</td>
-      <td><a href="https://github.com/JongSeoIm/dermalens">dermalens</a></td>
+      <td><a href="https://github.com/Lahmless/dermalens">dermalens</a></td>
       <td>피부 사진에서 병변 7종 중 가능성이 높은 3개 후보를 보여주는 분류 웹</td>
     </tr>
     <tr>
       <td>2024.08&nbsp;–&nbsp;2024.11</td>
-      <td><a href="https://github.com/JongSeoIm/cleartalk">cleartalk</a></td>
+      <td><a href="https://github.com/Lahmless/cleartalk">cleartalk</a></td>
       <td>음성 인식 결과를 기준 단어와 비교해 발음을 연습하는 Android 앱</td>
     </tr>
     <tr>
       <td>2024.05&nbsp;–&nbsp;2024.07</td>
-      <td><a href="https://github.com/JongSeoIm/nuguju">nuguju</a></td>
+      <td><a href="https://github.com/Lahmless/nuguju">nuguju</a></td>
       <td>큰 선택 영역과 단계별 화면으로 시니어가 쉽게 주문하는 Android 카페 키오스크</td>
     </tr>
     <tr>
       <td>2024.03&nbsp;–&nbsp;2024.06</td>
-      <td><a href="https://github.com/JongSeoIm/smart-mirror">smart-mirror</a></td>
+      <td><a href="https://github.com/Lahmless/smart-mirror">smart-mirror</a></td>
       <td>날씨·일정을 보여주고 음성으로 일부 기능을 제어하는 라즈베리파이 스마트 미러</td>
     </tr>
   </tbody>
@@ -100,17 +86,17 @@
   <tbody>
     <tr>
       <td>2026.12</td>
-      <td><a href="https://github.com/JongSeoIm/fullstack-review">fullstack-review</a></td>
-      <td>Java·Spring·SQL 코드를 한 줄씩 읽고 실행해 보는 복습용 웹페이지 (<a href="https://jongseoim.github.io/fullstack-review/">바로 보기</a>)</td>
+      <td><a href="https://github.com/Lahmless/fullstack-review">fullstack-review</a></td>
+      <td>Java·Spring·SQL 코드를 한 줄씩 읽고 실행해 보는 복습용 웹페이지 (<a href="https://lahmless.github.io/fullstack-review/">바로 보기</a>)</td>
     </tr>
     <tr>
       <td>2026.08</td>
-      <td><a href="https://github.com/JongSeoIm/react-stock">react-stock</a></td>
+      <td><a href="https://github.com/Lahmless/react-stock">react-stock</a></td>
       <td>미국 주식 종목을 검색해 시세·차트·뉴스·실적을 한 화면에서 확인하는 대시보드</td>
     </tr>
     <tr>
       <td>2026.07</td>
-      <td><a href="https://github.com/JongSeoIm/workgrid">workgrid</a></td>
+      <td><a href="https://github.com/Lahmless/workgrid">workgrid</a></td>
       <td>일정과 프로젝트를 빠르게 기록하고 월간 달력으로 확인하는 로컬 우선 플래너</td>
     </tr>
   </tbody>
